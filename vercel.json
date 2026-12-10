@@ -37,82 +37,82 @@
   "redirects": [
     {
       "source": "/PolicyVisor-Campaign-Overview-Last-3-Months-10-12-26",
-      "destination": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Campaign-Overview-Last-3-Months-10-12-26.html",
-      "destination": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Campaign-Overview-Last-3-Months-11-13-26",
-      "destination": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Campaign-Overview-Last-3-Months-11-13-26.html",
-      "destination": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Auto-Campaign-Performance-Last-3-Months-10-12-26",
-      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Auto-Campaign-Performance-Last-3-Months-10-12-26.html",
-      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Auto-Campaign-Performance-Last-3-Months-11-13-26",
-      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Auto-Campaign-Performance-Last-3-Months-11-13-26.html",
-      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Campaign-Performance-Last-3-Months-10-12-26",
-      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Campaign-Performance-Last-3-Months-10-12-26.html",
-      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Campaign-Performance-Last-3-Months-11-13-26",
-      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Campaign-Performance-Last-3-Months-11-13-26.html",
-      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-Last-3-Months-10-12-26",
-      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-Last-3-Months-10-12-26.html",
-      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-Last-3-Months-11-13-26",
-      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-Last-3-Months-11-13-26.html",
-      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
@@ -152,87 +152,182 @@
     },
     {
       "source": "/PolicyVisor-Campaign-Overview-All-Time-11-13-26",
-      "destination": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Campaign-Overview-All-Time-11-13-26.html",
-      "destination": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-13-26",
-      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-13-26.html",
-      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-13-26",
-      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-13-26.html",
-      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-13-26",
-      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-13-26.html",
-      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Monthly-Sales-by-Source-11-13-26",
-      "destination": "/PolicyVisor-Monthly-Sales-by-Source-11-23-26",
+      "destination": "/PolicyVisor-Monthly-Sales-by-Source-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Monthly-Sales-by-Source-11-13-26.html",
-      "destination": "/PolicyVisor-Monthly-Sales-by-Source-11-23-26",
+      "destination": "/PolicyVisor-Monthly-Sales-by-Source-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Source-ZIP-Sales-11-13-26",
-      "destination": "/PolicyVisor-Source-ZIP-Sales-11-23-26",
+      "destination": "/PolicyVisor-Source-ZIP-Sales-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Source-ZIP-Sales-11-13-26.html",
-      "destination": "/PolicyVisor-Source-ZIP-Sales-11-23-26",
+      "destination": "/PolicyVisor-Source-ZIP-Sales-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-11-13-26",
-      "destination": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "destination": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-11-13-26.html",
-      "destination": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "destination": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Inbound-Call-Review-11-13-26",
-      "destination": "/PolicyVisor-Inbound-Call-Review-11-23-26",
+      "destination": "/PolicyVisor-Inbound-Call-Review-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-Inbound-Call-Review-11-13-26.html",
-      "destination": "/PolicyVisor-Inbound-Call-Review-11-23-26",
+      "destination": "/PolicyVisor-Inbound-Call-Review-12-10-26",
       "permanent": false
     },
     {
       "source": "/PolicyVisor-ZIP-Sales-11-13-26.csv",
-      "destination": "/PolicyVisor-ZIP-Sales-11-23-26.csv",
+      "destination": "/PolicyVisor-ZIP-Sales-12-10-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Campaign-Overview-All-Time-11-23-26.html",
+      "destination": "/PolicyVisor-Campaign-Overview-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Auto-Campaign-Performance-All-Time-11-23-26.html",
+      "destination": "/PolicyVisor-Auto-Campaign-Performance-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Home-Campaign-Performance-All-Time-11-23-26.html",
+      "destination": "/PolicyVisor-Home-Campaign-Performance-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-11-23-26.html",
+      "destination": "/PolicyVisor-Home-Weekend-Campaign-Performance-All-Time-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Monthly-Sales-by-Source-11-23-26",
+      "destination": "/PolicyVisor-Monthly-Sales-by-Source-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Monthly-Sales-by-Source-11-23-26.html",
+      "destination": "/PolicyVisor-Monthly-Sales-by-Source-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Source-ZIP-Sales-11-23-26",
+      "destination": "/PolicyVisor-Source-ZIP-Sales-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Source-ZIP-Sales-11-23-26.html",
+      "destination": "/PolicyVisor-Source-ZIP-Sales-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "destination": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-11-23-26.html",
+      "destination": "/PolicyVisor-Lead-to-Sale-Gap-Analysis-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Inbound-Call-Review-11-23-26",
+      "destination": "/PolicyVisor-Inbound-Call-Review-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Inbound-Call-Review-11-23-26.html",
+      "destination": "/PolicyVisor-Inbound-Call-Review-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Most-Valuable-Prospect-11-23-26",
+      "destination": "/PolicyVisor-Most-Valuable-Prospect-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-Most-Valuable-Prospect-11-23-26.html",
+      "destination": "/PolicyVisor-Most-Valuable-Prospect-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/PolicyVisor-ZIP-Sales-11-23-26.csv",
+      "destination": "/PolicyVisor-ZIP-Sales-12-10-26.csv",
       "permanent": false
     }
   ]
